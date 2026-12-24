@@ -1,0 +1,16 @@
+QuantBioSR repository additions
+
+Extract this archive into C:\projects\quantbiosr (the existing project root).
+It contains documentation, four manuscript figures in PNG and PDF, the figure
+generation script, a GPU-free evidence audit script, the environment freeze,
+the dataset Git revision and a proposed .gitignore. It does not replace your
+trained models, original scripts or raw experiment results.
+
+After extraction, open CMD in the project folder:
+  .venv\Scripts\activate
+  python scripts\verify_research_bundle.py
+
+Review README.md and docs\REPRODUCIBILITY.md. Confirm your author name,
+affiliation, code/weight license, and whether to publish checkpoints. Do not
+delete or rerun the original experiment. Merge .gitignore if you already
+have one; retain necessary existing rules. Nothing is pushed to GitHub.

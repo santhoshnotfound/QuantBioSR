@@ -1,0 +1,21 @@
+# Python and local runtime
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+# Original dataset and nested checkout; pair manifests stay tracked
+data/biosr/
+data/**/*.tif
+data/**/*.tiff
+# Caches and duplicate expanded audit artifacts
+results/mpq_cache/
+results/exhaustive_validation_cache/
+results/mpq_benchmark.csv
+results/microscopy_figures.zip
+# Local exports / archives
+quantbiosr_research.zip
+quantbiosr_reproducibility.zip
+*.tmp

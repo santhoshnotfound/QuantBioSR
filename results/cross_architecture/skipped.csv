@@ -1,0 +1,22 @@
+architecture,budget,comparator,reason
+UNet,4.01,PSNR-MPQ,identical allocation
+UNet,4.01,Frequency-MPQ,identical allocation
+UNet,4.01,Topology-MPQ,identical allocation
+UNet,4.1,PSNR-MPQ,identical allocation
+UNet,4.1,Frequency-MPQ,identical allocation
+UNet,4.1,Topology-MPQ,identical allocation
+UNet,4.25,PSNR-MPQ,identical allocation
+UNet,4.25,Frequency-MPQ,identical allocation
+UNet,4.25,Topology-MPQ,identical allocation
+UNet,4.5,Frequency-MPQ,identical allocation
+UNet,4.5,Topology-MPQ,identical allocation
+UNet,5.0,Frequency-MPQ,identical allocation
+UNet,5.0,Topology-MPQ,identical allocation
+DnCNN,4.01,PSNR-MPQ,identical allocation
+DnCNN,4.01,Frequency-MPQ,identical allocation
+DnCNN,4.01,Topology-MPQ,identical allocation
+DnCNN,4.1,Frequency-MPQ,identical allocation
+DnCNN,4.1,Topology-MPQ,identical allocation
+DnCNN,4.25,Frequency-MPQ,identical allocation
+DnCNN,4.25,Topology-MPQ,identical allocation
+DnCNN,4.5,Topology-MPQ,identical allocation

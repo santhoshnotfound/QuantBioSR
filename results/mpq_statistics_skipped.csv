@@ -1,0 +1,14 @@
+target_budget,comparison,reason
+4.01,OSG-MPQ vs PSNR-MPQ,Identical allocation signature
+4.01,OSG-MPQ vs Frequency-MPQ,Identical allocation signature
+4.01,OSG-MPQ vs Topology-MPQ,Identical allocation signature
+4.1,OSG-MPQ vs PSNR-MPQ,Identical allocation signature
+4.1,OSG-MPQ vs Frequency-MPQ,Identical allocation signature
+4.1,OSG-MPQ vs Topology-MPQ,Identical allocation signature
+4.25,OSG-MPQ vs PSNR-MPQ,Identical allocation signature
+4.25,OSG-MPQ vs Frequency-MPQ,Identical allocation signature
+4.25,OSG-MPQ vs Topology-MPQ,Identical allocation signature
+4.5,OSG-MPQ vs Frequency-MPQ,Identical allocation signature
+4.5,OSG-MPQ vs Topology-MPQ,Identical allocation signature
+5.0,OSG-MPQ vs Frequency-MPQ,Identical allocation signature
+5.0,OSG-MPQ vs Topology-MPQ,Identical allocation signature

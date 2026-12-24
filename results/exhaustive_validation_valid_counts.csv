@@ -1,0 +1,16 @@
+metric,valid_samples,total_samples
+psnr,500,500
+ssim,500,500
+mae,500,500
+rmse,500,500
+psnr_drop,500,500
+ssim_drop,500,500
+fp32_deviation_mae,500,500
+fp32_high_spectral_error,500,500
+fp32_cldice,500,500
+fp32_endpoint_error,500,500
+fp32_component_error,500,500
+gt_high_spectral_error,500,500
+gt_cldice,500,500
+gt_endpoint_error,500,500
+gt_component_error,500,500
